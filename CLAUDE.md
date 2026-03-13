@@ -31,6 +31,15 @@
 Task contracts live in [docs/contracts/](docs/contracts/).
 Use `./scripts/new-contract.sh <task-name>` to create a new one from the template.
 
+## Tools & commands
+
+<!-- The exact scripts, CLIs, and tools available in this project. Be precise — agents use this to know what to reach for. -->
+<!-- Examples: -->
+<!-- - `./scripts/new-contract.sh <name>` — create a new task contract -->
+<!-- - `npm run dev` — start dev server -->
+<!-- - `npm run build` — production build -->
+<!-- - `npm test` — run test suite -->
+
 ## Key docs
 
 <!-- Links to relevant documentation. e.g.: -->

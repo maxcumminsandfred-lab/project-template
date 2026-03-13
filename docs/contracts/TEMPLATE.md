@@ -60,6 +60,14 @@ pytest tests/test_feature.py -v
 
 ---
 
+## Evaluation
+
+How do you know it worked beyond passing tests? List manual verification steps, expected outputs, screenshots to check, or specific behaviours to confirm:
+
+-
+
+---
+
 ## Constraints
 
 Hard rules the agent must not violate:
