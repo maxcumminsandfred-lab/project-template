@@ -40,6 +40,14 @@ Use `./scripts/new-contract.sh <task-name>` to create a new one from the templat
 <!-- - `npm run build` — production build -->
 <!-- - `npm test` — run test suite -->
 
+## Compaction notes
+
+<!-- What Claude should preserve when context compacts. Add project-specific items here. -->
+<!-- Global defaults (file paths, test failures, architecture decisions, active contract) are set in ~/.claude/CLAUDE.md -->
+<!-- Add anything project-specific, e.g.: -->
+<!-- - DB schema decisions -->
+<!-- - Current migration state -->
+
 ## Key docs
 
 <!-- Links to relevant documentation. e.g.: -->
